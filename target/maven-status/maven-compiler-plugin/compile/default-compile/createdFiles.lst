@@ -1,0 +1,4 @@
+com/dpp/model/Product.class
+com/dpp/repository/ProductRepository.class
+com/dpp/DppApplication.class
+com/dpp/controller/ProductController.class
